@@ -7,10 +7,10 @@ Next is the very important "Basic elements of the F24 steering geometry". Defini
 I don't think the other links are too important.
 
 As the links make clear, 
-*there should be some castor to help the cart to track straight, but too much and it is very hard to turn
-*there would be some camber (top of wheels in) to help with cornering, although if there are no turns, you wouldn't want any
-*there should be some toe-in, also for cornering.
-*there should be no Ackerman  
+* there should be some castor to help the cart to track straight, but too much and it is very hard to turn
+* there would be some camber (top of wheels in) to help with cornering, although if there are no turns, you wouldn't want any
+* there should be some toe-in, also for cornering.
+* there should be no Ackerman  
 
 **Testing Alignment**
 
