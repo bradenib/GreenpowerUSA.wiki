@@ -1,5 +1,5 @@
 Watch the linked video about how these types of disc brakes work.
-[caliper brake video](https://www.youtube.com/watch?time_continue=144&v=bj2icc2O2NY)
+[caliper brake video](https://www.youtube.com/watch?v=NmqGeLNcVIg)
 
 Our brakes seem like an obscure british brand, and although the important parts are the same from one manufacturer to another, the way to adjust the inner and outter pad gaps is a little different.  
 
