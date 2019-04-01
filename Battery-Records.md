@@ -13,3 +13,4 @@ Batteries are limited to how many charge/discharge cycles they can go through.  
 * 04/07/2018 almost completely drained for race (20 Ahr)
 * Topped off before summer 2018
 * Topped off after summer 2018
+* 03/30/2019 Practice at McHi (code error, so no current data, likely about 14 Ahr)
