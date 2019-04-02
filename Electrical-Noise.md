@@ -1,0 +1,5 @@
+In this case, noise is defined as unwanted signals that mess up the Arduino.
+
+The Arduino sometimes resets and the LCD often goes into a state of glichiness after the throttle button is released.  Capacitors were added to the power bus, then again on the LCD side, but the problem persisted.  See the oscilloscope traces, measured from the LCD power pins.
+
+Knowing that diodes are often used to reroute inductive current spikes, I looked it up just to make sure and found this good feedback.  [diodes and capacitors for motors](https://electronics.stackexchange.com/questions/95140/purpose-of-the-diode-and-capacitor-in-this-motor-circuit)  It works very well.  The oscilloscope shows no more spikes, although there is likely another effect on a signal wire to the LCD because it does seem to briefly reset.
