@@ -14,3 +14,7 @@ Observations
 * With the only noise filtering a 470 uF cap on the arduino power bus, the voltage drops to as little as 1V with a ringing waveform with 
 ** a period of 50 to 100 ns (~13 MHz) often lasting 80 us, but sometimes much less
 ** The period seems to be constant, everything else is a little variable
+
+I cut the power to the switch, thinking it might be picking up the noise along the long wire to the front, and directly connected the battery to the arduino power rail.  No improvement.
+
+Looking back at the Greenpower post on managing the spikes, I put a 1 uF cap in series with 10 ohms across the power rails (the only management) and it significantly improved the performance.  The Arduino seldom resets.  Strangely, the oscilloscope doesn't show a significant difference - still tons of noise and low voltages.
