@@ -7,7 +7,7 @@ Knowing that diodes are often used to reroute inductive current spikes, I looked
 EDIT:  Still having trouble.  Another great [great resource](http://www.greenpower.beamweb.co.uk/groups/electronics/VoltageTransients/index.html)
 * Put a diode and 100pF cap across motor (appropriate for THIS motor?  Depends on the frequency the motor spins?  Changing contacts?).  Resistance?
 * Put a diode and 100pF cap across the input to the solenoid?
-* Use Schotky diodes.  The power diodes I have may not be able to respond fast enough.
+* Use Schottky diodes.  The power diodes I have may not be able to respond fast enough.  ****The power diodes do not respond fast enough, not regular ones nor high power (one rated to peak of 200 A, but for regular power line rectification).  When a little Schottky was used, it went up in a puff of smoke.  It responded!  High current Schottky diodes cost around $50. 
 * Make connections to the battery.
 
 Observations
