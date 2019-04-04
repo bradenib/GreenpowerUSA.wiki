@@ -5,5 +5,12 @@ The Arduino sometimes resets and the LCD often goes into a state of glichiness a
 Knowing that diodes are often used to reroute inductive current spikes, I looked it up just to make sure and found this good feedback.  [diodes and capacitors for motors](https://electronics.stackexchange.com/questions/95140/purpose-of-the-diode-and-capacitor-in-this-motor-circuit)  It works very well.  The oscilloscope shows no more spikes, although there is likely another effect on a signal wire to the LCD because it does seem to briefly reset.
 
 EDIT:  Still having trouble.  Another great [great resource](http://www.greenpower.beamweb.co.uk/groups/electronics/VoltageTransients/index.html)
-Put a diode and 100pF cap across motor (appropriate for THIS motor?).
-Put a diode and 100pF cap across solenoid?
+* Put a diode and 100pF cap across motor (appropriate for THIS motor?  Depends on the frequency the motor spins?  Changing contacts?).  Resistance?
+* Put a diode and 100pF cap across the input to the solenoid?
+* Use Schotky diodes.  The power diodes I have may not be able to respond fast enough.
+* Make connections to the battery.
+
+Observations
+* With the only noise filtering a 470 uF cap on the arduino power bus, the voltage drops to as little as 1V with a ringing waveform with 
+** a period of 50 to 100 ns (~13 MHz) often lasting 80 us, but sometimes much less
+** The period seems to be constant, everything else is a little variable
