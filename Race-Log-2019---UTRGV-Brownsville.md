@@ -1,3 +1,5 @@
+[Data Analysis](https://docs.google.com/document/d/10hvrrWRsSCYHf4kBGQFJ32L9o2JeZNhN3jXHsUGDL5Y/edit?usp=sharing)
+
 New Kenda Kontact tires (65 psi, relatively aggressive tread) on the front, best used stock tires (40 psi, bulged when trying to go to 50 psi!) on the back.
 Battery set B.  One of the set A batteries showed a lower voltage than the rest, which we'll have to check out.
 
