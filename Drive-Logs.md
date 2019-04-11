@@ -10,7 +10,7 @@ The wheels had to be aligned, but it may have been a poor job - the adjusted tir
 
 ***Maybe it isn't so bad. There is some confusion about the readings from the current sensor and its calibration. I also may have been overly worried about the voltages. It's not unreasonable for them to drop down pretty low when under extreme load. It's bad for the battery's lifetime, but that's what we need to do. Definitely a good idea to avoid it during practice, but on the day of the race, go for it. And maybe the maximum speeds weren't as high because of shorter straights compared to the airport.
 
-03302019
+### 03302019
 
 Drove a large T in the large parking lot, so longer straightaways.  Top speed increased to between 8 and 9 m/s compared to 7 and 8 last week.  Probably due to re-alignment, which was also measured less frictional force.
 
