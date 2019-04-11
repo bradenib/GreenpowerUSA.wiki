@@ -6,6 +6,7 @@ Batteries are limited to how many charge/discharge cycles they can go through.  
 * Topped off before summer 2018
 * Topped off after summer 2018
 * 04/23/2019 Practice at McHi (14 Ahr)
+* 04/06/2019 Checked at UTRGV Brownsville for race, but one battery was found to have a low voltage (12.7 compared to 13), so set B was used
 
 
 **Set B**
@@ -14,3 +15,5 @@ Batteries are limited to how many charge/discharge cycles they can go through.  
 * Topped off before summer 2018
 * Topped off after summer 2018
 * 03/30/2019 Practice at McHi (code error, so no current data, likely about 14 Ahr)
+* 04/05/2019 Practice at UTRGV Brownsville for 30 minutes and charged that night (some bubbling heard from fast charge on old charger)
+* 04/06/2019 Used to win and charged two days later
