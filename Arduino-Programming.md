@@ -7,6 +7,11 @@ long int readings[numReadings];  //an array that stores the selected "window" of
 int readIndex=0;  //a particular element of the "window" array
 long int total = 0;  //the current sum of the elements in the "window", which when divided by numReadings gives the average
 
+//In Setup()
+    for (int thisReading = 0; thisReading < numReadings; thisReading++) {
+    readings[thisReading]=0;
+  }
+
 //In a function called periodically
     total=total-readings[readIndex];
     readings[readIndex]=time_interval*current/100;
