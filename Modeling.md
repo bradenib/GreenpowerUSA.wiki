@@ -6,18 +6,18 @@ Wheel radius Rw = 25 cm
 mass of cart and driver m = (120+50+110)/2.2 kg = 130 kg
 
 # Starting from Rest
-###No Friction
+### No Friction
 Maximum Motor Torque = 13.5 Nm
 max Torque at the wheel = max axel torque = max motor torque * axel sprocket radius / motor sprocket radius
 max acceleration = max Fnet/m = max net Torque / (wheel radius * mass)
 max acceleration = 2.4 m/s^2
 
-###Including Friction
+### Including Friction
 Rolling friction is modeled as the normal force times a coefficient (that depends on tire pressure), where 0.05 was used by [Chipping Sodbury](http://www.greenpower.beamweb.co.uk/files/TechnicalInfo/GreenpowerScience/) = Ff = 0.05*130*10 = 65 N
 max acceleration = (max net Torque/ wheel radius - rolling friction)/mass = (280N - 65N)/130kg= 1.65 m/s^2
 
 # Maximum Speed 
-###Ignoring Air Drag
+### Ignoring Air Drag
 Torque at wheels/Rw = rolling friction, since there's no net force
 Tm*Ra/(Rm*Rw) = 65 N
 Tm = 2.8 Nm
