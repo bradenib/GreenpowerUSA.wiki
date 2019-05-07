@@ -1,0 +1,28 @@
+[Motor Datasheet](http://www.greenpower.beamweb.co.uk/files/TechnicalInfo/GreenpowerF24PerformanceGraph.pdf)
+
+Motor Sprocket radius Rm = 1.8 cm (rough measurements)
+Axel Sprocket radius Ra = 10.5 cm
+Wheel radius Rw = 25 cm
+mass of cart and driver m = (120+50+110)/2.2 kg = 130 kg
+
+# Starting from Rest
+###No Friction
+Maximum Motor Torque = 13.5 Nm
+max Torque at the wheel = max axel torque = max motor torque * axel sprocket radius / motor sprocket radius
+max acceleration = max Fnet/m = max net Torque / (wheel radius * mass)
+max acceleration = 2.4 m/s^2
+
+###Including Friction
+Rolling friction is modeled as the normal force times a coefficient (that depends on tire pressure), where 0.05 was used by [Chipping Sodbury](http://www.greenpower.beamweb.co.uk/files/TechnicalInfo/GreenpowerScience/)
+max acceleration = (max net Torque/ wheel radius - rolling friction)/mass = (280 - 0.05*130*10)/130 = 1.65 m/s^2
+
+# Maximum Speed 
+###Ignoring Air Drag
+Torque at wheels/Rw = rolling friction, since there's no net force
+Tm*Ra/(Rm*Rw) = 65 N
+Tm = 2.8 Nm
+From the motor datasheet, this torque corresponds to a rotation speed of about 1700 rpm.  For every revolution of the motor, the wheel rotates 1.8/10.5 = 0.17 times, so the wheel rotation speed would be 291 rpm, or 30.5 rad/s.  This corresponds to a cart speed of 30.5 rad/s * 0.25 m = 7.6 m/s, a little lower than the 8.5 m/s that has been measured from a race.
+Even better, a function between torque and rotation speed of the motor can be determined from the datasheet.  Tm = (215-Wm)/15.5, where Wm is the rotation speed of the motor, and using basic metric units.
+
+
+
