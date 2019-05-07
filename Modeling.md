@@ -31,5 +31,7 @@ How about a model of velocity with time?  [Check it out](https://www.desmos.com/
 
 <img src="https://github.com/bradenib/GreenpowerUSA/blob/master/Modeling%20and%20Theory/velocity_model_graph.png" width="300" height="300">
 
+Checking the alignment data, the deceleration due to rolling friction was 0.0772 m/s^2, so the coefficient of rolling friction was around 0.00772, much lower than the researched value used above, 0.05.  Updating the model results in a maximum speed of around 9.0 m/s, just over our observed maximum speeds.
 
+### Air Resistance
 
