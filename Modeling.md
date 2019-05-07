@@ -28,7 +28,7 @@ The relationship between motor speed and cart speed is v = Wm*Rm*Rw/Ra.
 Doing all the substituting and defining b = Rm*Rw/Ra = 0.0428 m, v = b*(215-b*15.5*Ff) = 7.4 m/s
 
 How about a model of velocity with time?  [Check it out](https://www.desmos.com/calculator/b2fnzosuz1) in Desmos, based on gear ratios, the torque/speed model of the motor, the wheel radius, etc.  Work shown in this [photo](https://github.com/bradenib/GreenpowerUSA/blob/master/Modeling%20and%20Theory/velocity_model.jpg?raw=true).  
-<img src="https://github.com/bradenib/GreenpowerUSA/blob/master/Modeling%20and%20Theory/velocity_model_graph.png" width="200" height="300">
+<img src="https://github.com/bradenib/GreenpowerUSA/blob/master/Modeling%20and%20Theory/velocity_model_graph.png" width="300" height="300">
 
 
 
