@@ -13,7 +13,7 @@ max acceleration = max Fnet/m = max net Torque / (wheel radius * mass)
 max acceleration = 2.4 m/s^2
 
 ### Including Friction
-Rolling friction is modeled as the normal force times a coefficient (that depends on tire pressure), where 0.05 was used by [Chipping Sodbury](http://www.greenpower.beamweb.co.uk/files/TechnicalInfo/GreenpowerScience/) = Ff = 0.05*130*10 = 65 N
+Rolling friction is modeled as the normal force times a coefficient (that depends on tire pressure), where 0.05 was used by [Chipping Sodbury](http://www.greenpower.beamweb.co.uk/files/TechnicalInfo/GreenpowerScience/) = Ff = 0.05(130)10 = 65 N
 max acceleration = (max net Torque/ wheel radius - rolling friction)/mass = (280N - 65N)/130kg= 1.65 m/s^2.  This compares very well with data collected while racing.
 
 # Maximum Speed 
