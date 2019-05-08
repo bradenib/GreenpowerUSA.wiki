@@ -35,3 +35,7 @@ Checking the alignment data, the deceleration due to rolling friction was 0.0772
 
 ### Air Resistance
 
+With air resistance, check out [Desmos](https://www.desmos.com/calculator/ooxhxegoer).  The solution to the differential equation is ugly, and a solution in terms of velocity wasn't working out, but we can still see that with reasonable assumptions (cross setional area of 0.4 m^2, drag coefficient of 0.7) drag only drops the top speed by about 0.3 m/s.
+
+### Absolute Maximum
+The absolute maximum speed with current gearing will be hard to improve, playing with Desmos.  The most significant chages to maximum speed will come from playing with the gear ratio.
